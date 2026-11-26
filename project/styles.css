@@ -1,0 +1,195 @@
+
+/* General styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    color: #263238;
+    background-color: #DCEEF2;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #145C45;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.tagline {
+    color: #F5E4BD;
+    margin-bottom: 0;
+    font-size: 1.1rem;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-top: 5px solid #D9A441;
+}
+
+h2 {
+    color: #145C45;
+    border-bottom: 2px solid #D9A441;
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    color: #145C45;
+}
+
+li {
+    margin-bottom: 0.7rem;
+}
+
+/* Color schema examples */
+.color-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.color-box {
+    width: 70px;
+    height: 50px;
+    border: 1px solid #263238;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.forest-green {
+    background-color: #145C45;
+}
+
+.ocean-blue {
+    background-color: #DCEEF2;
+}
+
+.golden-sand {
+    background-color: #D9A441;
+}
+
+.charcoal {
+    background-color: #263238;
+}
+
+.font-poppins {
+    font-family: "Poppins", sans-serif;
+}
+
+.font-open-sans {
+    font-family: "Open Sans", sans-serif;
+}
+
+/* Wireframes */
+.wireframe {
+    border: 2px solid #145C45;
+    padding: 0.7rem;
+    margin: 1rem auto 2rem;
+    background-color: #F5F5F5;
+    text-align: center;
+}
+
+.mobile {
+    max-width: 300px;
+}
+
+.desktop {
+    max-width: 850px;
+}
+
+.wf-header,
+.wf-hero,
+.wf-section,
+.wf-footer {
+    padding: 1rem;
+    margin-bottom: 0.7rem;
+    border: 1px dashed #145C45;
+}
+
+.wf-header {
+    background-color: #145C45;
+    color: white;
+}
+
+.wf-hero {
+    background-color: #DCEEF2;
+    padding: 2rem 1rem;
+}
+
+.wf-section {
+    background-color: #F5E4BD;
+}
+
+.wf-footer {
+    background-color: #145C45;
+    color: white;
+    margin-bottom: 0;
+}
+
+.wf-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: #145C45;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.3rem;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        padding: 0 0.7rem;
+    }
+
+    section {
+        padding: 1rem;
+    }
+
+    .color-item {
+        align-items: flex-start;
+    }
+
+    .wf-columns {
+        grid-template-columns: 1fr;
+    }
+}
