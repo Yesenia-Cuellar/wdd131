@@ -1,0 +1,168 @@
+/* Product Review Form */
+
+form {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #b9d9e9;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #0000001f;
+}
+
+form>label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #164e75;
+    font-weight: 700;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #8baebe;
+    border-radius: 5px;
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #087cae;
+    border-color: #087cae;
+}
+
+input[type="radio"] {
+    accent-color: #087cae;
+}
+
+input[type="checkbox"] {
+    accent-color: #087cae;
+}
+
+fieldset {
+    margin-top: 22px;
+    padding: 15px;
+    border: 1px solid #b9d9e9;
+    border-radius: 6px;
+}
+
+legend {
+    padding: 0 8px;
+    color: #164e75;
+    font-weight: 700;
+}
+
+.rating-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.rating-options label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    color: #164e75;
+    font-size: 1.2rem;
+}
+
+.rating-options input {
+    width: auto;
+    padding: 0;
+    margin: 0;
+}
+
+fieldset label {
+    display: block;
+    margin: 12px 0;
+    color: #263746;
+}
+
+fieldset input[type="checkbox"] {
+    width: auto;
+    padding: 0;
+    margin-right: 8px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"] {
+    display: block;
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #164e75;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #087cae;
+}
+
+/* Confirmation Page */
+
+.confirmation {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #b9d9e9;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #0000001f;
+    text-align: center;
+}
+
+.confirmation h1 {
+    color: #164e75;
+}
+
+.confirmation p {
+    line-height: 1.6;
+}
+
+.confirmation a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #164e75;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.confirmation a:hover {
+    background-color: #087cae;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+    form {
+        margin: 15px 5px;
+        padding: 18px;
+    }
+
+    .rating-options {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .confirmation {
+        margin: 15px 5px;
+        padding: 20px;
+    }
+}
