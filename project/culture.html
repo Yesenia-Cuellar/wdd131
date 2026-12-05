@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Salvadoran food, traditions, festivals, and culture.">
+    <meta name="author" content="Yesenia Cuellar">
+    <title>Culture and Traditions | Discover El Salvador</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="logo.webp" alt="Discover El Salvador logo" class="site-logo">
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="culture.html" aria-current="page">Culture &amp; Traditions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h1>Culture and Traditions</h1>
+            <p>
+                Discover the traditions, delicious food, celebrations,
+                and cultural heritage that make El Salvador special.
+            </p>
+        </section>
+
+        <section class="culture-section">
+            <h2>Traditional Salvadoran Food</h2>
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <img src="images/food.webp" alt="Traditional Salvadoran pupusas" loading="lazy">
+                    <h3>Pupusas</h3>
+                    <p>
+                        Pupusas are one of the most popular traditional
+                        foods in El Salvador. They are handmade corn
+                        tortillas filled with ingredients such as cheese,
+                        beans, or pork. They are usually served with
+                        tomato salsa and curtido.
+                    </p>
+                </div>
+
+                <div class="culture-card">
+                    <img src="images/food.webp" alt="Traditional Salvadoran food" loading="lazy">
+                    <h3>Traditional Dishes</h3>
+                    <p>
+                        Salvadoran cuisine includes delicious dishes
+                        such as yuca frita, tamales, riguas, and
+                        atol de elote. These foods are part of the
+                        country's traditions and family gatherings.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="culture-section">
+            <h2>August Festivals</h2>
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <img src="images/traditional.webp" alt="Traditional celebrations and festivals in El Salvador"
+                        loading="lazy">
+                    <h3>Festivities and Celebrations</h3>
+                    <p>
+                        El Salvador celebrates many cultural and religious
+                        traditions throughout the year. The August
+                        festivities in San Salvador honor the Divine
+                        Savior of the World and include parades,
+                        music, food, and community activities.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="culture-section">
+            <h2>Family and Community</h2>
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <img src="images/community.webp" alt="Salvadoran family and community gathering" loading="lazy">
+                    <h3>Family Traditions</h3>
+                    <p>
+                        Family is an important part of Salvadoran culture.
+                        People often gather to share meals, celebrate
+                        special occasions, enjoy conversations, and
+                        maintain traditions across generations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="culture-section">
+            <h2>History and Cultural Heritage</h2>
+            <p>
+                El Salvador has a rich cultural heritage influenced
+                by Indigenous communities, Spanish traditions, and
+                its own history. Its music, crafts, celebrations,
+                food, and local customs reflect the identity
+                and creativity of its people.
+            </p>
+        </section>
+
+        <section class="culture-section">
+            <h2>Share Your Favorite Topic</h2>
+            <p>
+                What would you like to discover about El Salvador?
+                Complete the form to receive a personalized message.
+            </p>
+
+            <form id="visitor-form">
+                <label for="visitor-name">Your name:</label>
+                <input type="text" id="visitor-name" name="visitor-name" placeholder="Enter your name" required
+                    maxlength="40">
+
+                <label for="favorite-topic">Choose your favorite topic:</label>
+                <select id="favorite-topic" name="favorite-topic" required>
+                    <option value="">Select a topic</option>
+                    <option value="food">Traditional Food</option>
+                    <option value="traditions">Traditions and Celebrations</option>
+                    <option value="history">History and Culture</option>
+                </select>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="visitor-message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Discover El Salvador | Yesenia Cuellar</p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

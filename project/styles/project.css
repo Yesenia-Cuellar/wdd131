@@ -1,0 +1,405 @@
+/* General styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    color: #263238;
+    background-color: #DCEEF2;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+}
+
+h2 {
+    color: #145C45;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Header */
+header {
+    background-color: #145C45;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.site-logo {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #D9A441;
+    text-decoration: underline;
+}
+
+/* Hero section */
+.hero {
+    min-height: 450px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/el-salvador.webp");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    color: #D9A441;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+.button {
+    display: inline-block;
+    background-color: #D9A441;
+    color: #263238;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+.button:hover,
+.button:focus {
+    background-color: white;
+    color: #145C45;
+}
+
+/* Welcome section */
+.welcome {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Highlight cards */
+.highlights {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.highlight-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 1.5rem;
+    text-align: center;
+}
+
+.highlight-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.highlight-card h3 {
+    color: #145C45;
+    padding: 0 1rem;
+}
+
+.highlight-card p {
+    padding: 0 1rem;
+}
+
+.highlight-card a {
+    color: #145C45;
+    font-weight: 700;
+}
+
+.highlight-card a:hover,
+.highlight-card a:focus {
+    color: #8A5A00;
+}
+
+/* Page introduction */
+.page-intro {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.page-intro h1 {
+    color: #145C45;
+}
+
+/* Destinations page */
+.destination-section {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.destination-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.destination-card h3 {
+    color: #145C45;
+}
+
+/* Culture page */
+.culture-section {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+.culture-section h2 {
+    color: #145C45;
+    margin-bottom: 15px;
+}
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.culture-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.culture-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.culture-card h3,
+.culture-card p {
+    margin: 15px;
+}
+
+.culture-card h3 {
+    color: #145C45;
+}
+
+/* Visitor form */
+#visitor-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#visitor-form label {
+    font-weight: 700;
+}
+
+#visitor-form input,
+#visitor-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+    background-color: white;
+}
+
+#visitor-form button {
+    background-color: #145C45;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+
+#visitor-form button:hover,
+#visitor-form button:focus {
+    background-color: #0d4433;
+}
+
+#visitor-message {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 12px;
+    font-weight: 600;
+    background-color: white;
+    border-radius: 5px;
+}
+
+/* References page */
+.references-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.references-section h2 {
+    color: #145C45;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.references-section ul {
+    padding-left: 25px;
+}
+
+.references-section li {
+    margin-bottom: 15px;
+}
+
+.references-section a {
+    color: #145C45;
+    font-weight: 600;
+}
+
+.references-section a:hover,
+.references-section a:focus {
+    color: #8A5A00;
+}
+
+/* Footer */
+footer {
+    background-color: #145C45;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.3rem;
+}
+
+footer a {
+    color: #D9A441;
+    font-weight: 600;
+}
+
+/* Responsive design */
+@media screen and (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .highlight-grid,
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    .page-intro,
+    .destination-section {
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    .destination-card {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card img {
+        height: 220px;
+    }
+
+    .culture-section {
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    .references-section {
+        margin: 1rem;
+        padding: 1rem;
+    }
+}
